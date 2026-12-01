@@ -48,6 +48,17 @@ The src directory contains the Java source code.
 3. Configure JDK 24.
 4. Locate and execute the main class of the desired example.
 
+## 💻 Execution Examples
+
+### Football
+![Football execution](execution-football.png)
+
+### Basketball
+![Basketball execution](execution-basketball.png)
+
+### League of Legends
+![League of Legends execution](execution-league-of-legends.png)
+
 ## 🎓 Academic Context
 
 This project was developed as part of the Software Reuse course in the Computer Engineering degree at UNIR, specializing in Software Engineering.
