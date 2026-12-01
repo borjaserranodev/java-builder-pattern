@@ -31,6 +31,16 @@ The project explores object-oriented programming, software reusability and the c
 
 The src directory contains the Java source code.
 
+## 📐 UML Class Diagrams
+
+### Diagram 1
+
+![UML Diagram 1](UML-diagrama-1.png)
+
+### Diagram 2
+
+![UML Diagram 2](UML-diagrama-2.png)
+
 ## ▶️ How to Run
 
 1. Clone or download this repository.
